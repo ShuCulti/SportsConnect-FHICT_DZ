@@ -1,0 +1,158 @@
+.sportsB{ position: absolute; top: 4px; left: 625px; padding: 1; height: 30}
+.eventsB{ position: absolute; top: 4px; left: 720px; padding: 1; height: 30}
+.mapB{ position: absolute; top: 4px; left: 815px; padding: 1; height: 30}
+.coursesB{ position: absolute; top: 4px; left: 893px; padding: 1; height: 30}
+.newsB{ position: absolute; top: 4px; left: 1000px; padding: 1; height: 30}
+.LeaderboardB{ position: absolute; top: 4px; left: 1085px; padding: 1; height: 30}
+
+.MainRect{
+    position: absolute; top: 90px; left:-90px;
+    width: 1410px; height: 300px;
+    border-radius: 16px; background: #4040ffc6;
+    color: #E2E8F0; display: flex;
+    flex-direction: column; align-items: left; justify-content: left;
+}
+
+.stackText{
+    display: flex; flex-direction: column; gap: 12px;
+    width: 320px; text-align: left; align-items: stretch;
+}
+
+.aqua{
+    color:aqua
+}
+
+.DaysActiveB{
+    position: absolute; top: 190px;left:10px;
+    width: 90px; height: 50px;
+    border-radius: 10px; background: #141476; color: white;
+    display: flex; flex-direction: column; align-items: left;
+    justify-content: left; font-size: 21px; border: 1px solid rgba(255,255,255,.15);
+}
+
+.EventsJoinedB{
+    position: absolute; top: 190px;left:120px;
+    width: 90px; height: 50px;
+    border-radius: 10px; background: #141476; color: white;
+    display: flex; flex-direction: column; align-items: left;
+    justify-content: left; font-size: 21px; border: 1px solid rgba(255,255,255,.15);
+}
+
+.SportsPlayedB{
+    position: absolute; top: 190px;left: 230px;
+    width: 90px; height: 50px;
+    border-radius: 10px; background: #141476; color: white;
+    display: flex; flex-direction: column; align-items: left;
+    justify-content: left; font-size: 21px; border: 1px solid rgba(255,255,255,.15);
+}
+
+.xsmalltext{
+    font-size:x-small;
+    position: absolute ; top: 20px;
+}
+.xsmalltxt{
+    font-size:x-small;
+}
+.semi-bold{
+    font-weight:400;
+}
+.kiessporttxt{
+    font-size:small;
+    position: absolute ; top: -5px; left: 25px;
+}
+
+.kiessportinput{
+    width: 650px;
+    height: 21px;
+    border-radius: 5px;
+}
+
+.SportBox{
+    width: 760px; height: 395px; background: #0b1221;
+    position: absolute; top:430px; left: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+.AllSports{
+    width: 100px; height: 30px; background: #295ed0;
+    position: absolute; top:70px; left: 30px;
+    display: flex;
+    flex-direction: row;
+    font-size: smaller;
+}
+.TeamSports{
+    width: 120px; height: 30px; background: #295ed0;
+    position: absolute; top:70px; left: 140px;
+    display: flex;
+    flex-direction: row;
+    font-size: smaller;
+}
+
+.Individual{
+    width: 100px; height: 30px; background: #295ed0;
+    position: absolute; top:70px; left: 270px;
+    display: flex;
+    flex-direction: row;
+    font-size: smaller;
+}
+
+.Trending{
+    width: 100px; height: 30px; background: #295ed0;
+    position: absolute; top:70px; left: 380px;
+    display: flex;
+    flex-direction: row;
+    font-size: smaller;
+}
+
+.Basketball_IMG{
+    position: relative; top: 500px; left: 30px;
+}
+
+.textbox{padding: 0.3em 0.3em; display: flex; text-align: left; width: auto; position: absolute; top: 15px; left: 120px; 
+    align-items: stretch; width: 300px;
+}
+
+.navbar {
+    position: absolute ; top: 0px; left: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #0A0B10;
+    color: white;
+    position: sticky;
+    z-index: 100;
+    }
+
+.nav-brand a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  position: absolute ; top: 0px; left: 0px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #4040FF;
+}
+
+.nav-links .active a {
+  background-color: #007bff;
+}

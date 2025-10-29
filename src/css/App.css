@@ -1,0 +1,494 @@
+
+.select{
+  background:#0e1421; color:#E2E8F0;
+  border:1px solid #223049; border-radius:10px;
+  padding:8px 12px; min-width:180px;
+}
+.select:focus{ outline:2px solid #1E88E5; outline-offset:2px }
+
+.pill-nav-container {
+  position: absolute;
+  top: 1em;
+  z-index: 99;
+}
+
+@media (max-width: 768px) {
+  .pill-nav-container {
+    width: 100%;
+    left: 0;
+  }
+}
+
+.pill-nav {
+  --nav-h: 42px;
+  --logo: 36px;
+  --pill-pad-x: 18px;
+  --pill-gap: 3px;
+  width: max-content;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .pill-nav {
+    width: 100%;
+    justify-content: space-between;
+    padding: 0 1rem;
+    background: transparent;
+  }
+}
+
+.pill-nav-items {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--nav-h);
+  background: var(--base, #000);
+  border-radius: 9999px;
+}
+
+.pill-logo {
+  width: var(--nav-h);
+  height: var(--nav-h);
+  border-radius: 50%;
+  background: var(--base, #000);
+  padding: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.pill-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pill-list {
+  list-style: none;
+  display: flex;
+  align-items: stretch;
+  gap: var(--pill-gap);
+  margin: 0;
+  padding: 3px;
+  height: 100%;
+}
+
+.pill-list > li {
+  display: flex;
+  height: 100%;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 var(--pill-pad-x);
+  background: var(--pill-bg, #fff);
+  color: var(--pill-text, var(--base, #000));
+  text-decoration: none;
+  border-radius: 9999px;
+  box-sizing: border-box;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.pill .hover-circle {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  border-radius: 50%;
+  background: var(--base, #000);
+  z-index: 1;
+  display: block;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.pill .label-stack {
+  position: relative;
+  display: inline-block;
+  line-height: 1;
+  z-index: 2;
+}
+
+.pill .pill-label {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  line-height: 1;
+  will-change: transform;
+}
+
+.pill .pill-label-hover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--hover-text, #fff);
+  z-index: 3;
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.pill.is-active::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background: var(--base, #000);
+  border-radius: 50px;
+  z-index: 4;
+}
+
+.desktop-only {
+  display: block;
+}
+
+.navpill {
+    position: absolute ; top: 265px; left: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px;
+    background-color: #0A0B10;
+    color: white;
+    border-radius: 16px;
+}
+
+
+.navpill-brand a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  position: absolute ; top: 0px; left: 0px;
+}
+
+.navpill-links {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  margin: 0;
+  padding: 0px;
+}
+
+.navpill-links a {
+  color: white;
+  text-decoration: none;
+  padding: 4px;
+  border-radius: 16px;
+  transition: background-color 0.3s;
+}
+
+.navpill-links a:hover {
+  background-color: #4040FF;
+}
+
+.navpill-links .active a {
+  background-color: #007bff;
+}
+.navpill-links .active::after {
+  background-color: #007bff;
+}
+/* Common page styles */
+.page-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Button styles */
+.view-map-btn, .view-all-btn, .load-more-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Card styles */
+.event-card, .news-card, .course-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.event-card:hover, .news-card:hover, .course-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Tab styles */
+.sports-tabs, .leaderboard-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tab-btn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Grid styles */
+.sports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.sport-card {
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.sport-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.createEventB{
+  position: absolute; top: 100px; left: 1280px;
+}
+.inputEvent{
+  position: relative; top: 20px; left: 20px;
+  padding: 4px;
+  width: 990px;
+}
+.EventSortPos{
+  position: relative; top: 20px; left: 21px; 
+}
+
+.EventDivSearch{
+  position: absolute; left: 30px;
+  width: 1400px;  height: 70px; 
+  background-color: #223049;
+  border-radius: 14px;
+}
+.EventsPageBox{
+  display: flex; flex-direction: column;
+  gap: 11px;
+}
+
+.EventsPageTab{
+  position: relative; top: 140px; left: 30px;
+  width: 1400px; height: 250px;
+  display: flex; justify-content: left;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+}
+.EventsPageTab:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+.EventsPageB{
+  padding: 4px;
+  width: 140px; height: 35px;
+}
+
+.EventsPageImage {
+  border-radius: 8px;
+  cursor: pointer;
+  width: 180px;
+  height: 230px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.EventsPageImage:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.EventsPage1234 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.EventsPage1234:hover{
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 8px; 
+  pointer-events: none; 
+}
+
+.EventsPageImageOverlay {
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 8px; 
+  pointer-events: none; 
+}
+
+.NewsCardImage{
+  position: relative; top: 10px; left: 10px;
+  width: 700px; height: 600px;
+  display: flex; justify-content: left;
+  position: relative; 
+  border-radius: 10px;
+  transition: transform 1s ease, box-shadow 1s ease;
+}
+.NewsCardImage:hover{
+  transform: translateY(-5px) scale(1.01);
+}
+.NewsCardImageOverlay{
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 10px; 
+  pointer-events: none; 
+}
+
+.NewsCardImage123 {
+  border-radius: 8px;
+  cursor: pointer;
+  width: 80px;
+  height: 60px;
+  text-align: left;
+  transition: transform 2s ease, box-shadow 2s ease;
+}
+
+.NewsCardImage123:hover {
+  transform: translateY(-3px) scale(1.00);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.NewsPageDiv{
+  position: absolute; top: 0px ; left: 700px ;
+  width: 700px; height: 600px;
+  background-color: #646cff;
+  border-radius: 10px;
+}
+
+.ZaNews:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.ZaNews {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+
+.HomeSupportN{
+  position: relative; top: 1000px; left: -20px;
+  background: #4040FF;
+  max-width: 1600px; height: 310px;    
+  margin: 0 auto;         
+  padding: 16px;
+  width: 1457.5px;
+  
+
+}
+
+.NewsPageDetails{
+  width: 683px;
+}
+
+.NewsPageImage12 {
+  border-radius: 8px;
+  cursor: pointer;
+  width: 200px; height: 400px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.NewsPageImage12:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.NewsPageDiv1{
+  position: absolute; top: 700px ; left: 205px ;
+  width: 480px; height: 400px;
+  background-color: #646cff;
+  border-radius: 10px;
+}
+
+.NewsPageDiv2{
+  position: absolute; top: 700px ; left: 860px ;
+  width: 480px; height: 400px;
+  background-color: #646cff;
+  border-radius: 10px;
+}
+
+.NewsPageImage3 {
+  border-radius: 8px;
+  cursor: pointer;
+  width: 430px; height: 400px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.NewsPageImage3:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.NewsPageDiv3{
+  position: absolute; top: 1150px ; left: 500px ;
+  width: 700px; height: 400px;
+  background-color: #646cff;
+  border-radius: 10px;
+}

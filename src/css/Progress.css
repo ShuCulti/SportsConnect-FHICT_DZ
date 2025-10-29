@@ -1,0 +1,150 @@
+.ProgressBox{
+    width: 500px; height: 725px; background: #0b1221;
+    position: absolute; top: 430px; left: 950px;
+    border-radius: 10px;
+}
+
+/* progress bar */
+
+.progress-container {
+  margin: 1rem 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50, #45a049);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* progress Tracker don't forget you dumbass */
+
+.progress-tracker {
+  position: relative;
+  margin: 2rem 0;
+}
+
+.progress-line {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #e0e0e0;
+  z-index: 1;
+}
+
+.progress-line-fill {
+  height: 100%;
+  background-color: #4CAF50;
+  transition: width 0.3s ease;
+}
+
+.progress-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  border: 3px solid white;
+}
+
+.progress-step.completed .step-dot {
+  background-color: #4CAF50;
+}
+
+.progress-step.current .step-dot {
+  background-color: #2196F3;
+}
+
+/* Achievements */
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.achievement-card {
+  display: flex;
+  align-items: center; left: 20px;
+  padding: 0.5rem;
+  position: absolute; 
+  width: 85%;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: rgb(0, 0, 0);
+  transition: all 0.3s ease;
+}
+
+.achievement-card.unlocked {
+  border-color: #4CAF50;
+  background: #f8fff8;
+}
+
+.achievement-card.locked {
+  opacity: 0.6;
+}
+
+.achievement-icon {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+
+.achievement-info {
+  flex: 1;
+}
+
+.achievement-progress {
+  width: 100%;
+  height: 4px;
+  background-color: #e0e0e0;
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+.achievement-progress-bar {
+  height: 100%;
+  background-color: #2196F3;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.badge-unlocked {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.progress-tab-align{
+  position: relative;left: 10px;
+}
+.RecentActivityH3{
+  position: relative; top: 125px;left: 10px;
+}
+
+.RecentActvity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}

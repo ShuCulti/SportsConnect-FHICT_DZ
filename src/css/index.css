@@ -1,0 +1,564 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+html,body{height: 100; margin: 0}
+.center{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content:space-evenly;
+  align-items: center ;
+  gap: 7px;
+}
+
+
+html, body, #root { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; }
+
+.LogInPgBg {
+  background-image: url("/LogInPageBG.png");
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+.labelleft{
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  text-align: left;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;
+  text-align: left;      
+  align-items: stretch; 
+}
+
+.line {
+  height: 2px;
+  width: 80%;
+  background-color: rgb(0, 0, 0);
+  margin: 20px ;
+}
+
+hr{
+  position: absolute; top: 46px; left: 0px;
+  height: 2px; width:100%;
+  border: none;
+  background-color: #4040FF;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 5px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 400;
+  font-family: inherit;
+  background-color: #0a0909;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.logBut{
+  border-radius: 5px;
+  border: 1px solid transparent;
+  padding: 0.6em 3em;
+  font-size: 1em;
+  font-weight: 400;
+  font-family: inherit;
+  background-color: #0a0909;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.logoWrap { 
+  display: flex; 
+  justify-content: center; 
+  margin-top: 24px; 
+  
+}
+.logo{ 
+  height: 80px; 
+  width: auto; 
+  align-items: center;
+}  
+
+.background{
+  height: 100vh;
+  margin: 0;
+  justify-content: left;
+  align-items: left;
+}
+.backgroundWrap{
+  display: flex;
+  justify-content: left;
+  margin-bottom: 0;
+}
+
+.inputbox{
+  padding: 0.5em 0.3em;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+.BasketballImgCard {
+  position: absolute;
+  top: 550px;
+  left: 65px;
+  border-radius: 16px;
+  cursor: pointer;
+  width: 200px;
+  height: 100px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.BasketballImgCard:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.BasketballImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px; 
+  display: block;
+}
+
+.BasketballImgOverlay {
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 16px; 
+  pointer-events: none;
+}
+
+.ImgCarte {
+  border-radius: 16px;
+  cursor: pointer;
+  width: 200px;
+  height: 100px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ImgCarte:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.Img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.ImgOverlay {
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 16px; 
+  pointer-events: none; 
+}
+
+.EventsNearBox{
+  position: relative; top: 790px ; left: 30px;
+  width: 760px; height: 670px;
+  background: #4040FF;
+  border-radius: 10px;
+  
+}
+.EventTab{
+  width: 700px; height: 170px;
+  display: flex; justify-content: left;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+}
+.EventTab:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+.MoreEvents{
+  width: 700px;
+  position: relative; top: 55px; left: 30px;
+}
+.EventsText{
+  position: relative; left: 10px;
+}
+.EventTitle{
+  position: relative; top: -1px; left: 4px;
+}
+.ViewMap{
+  position: absolute; top: 10px; left: 655px;
+  padding: 6px
+
+}
+.EventsNearYou{
+  position: relative; top: 12px; left: 20px;
+}
+
+.TrendingChannelsBox{
+  position: relative; top: 425px ; left: 950px;
+  width: 500px; height: 595px; background: #4040FF;
+  border-radius: 10px;
+  justify-content: center;
+}
+.ChannelTitle{
+  position: relative; top: -1px; left: 45px;
+}
+
+.TrendingTab{
+  width: 460px; height: 145px;
+  display: flex; flex-direction: column;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+}
+.TrendingTab:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+.ExploreAllChannels{
+  width: 460px;
+  position: relative; top: 55px; left: 20px;
+}
+
+.ChannelCard {
+  border-radius: 16px;
+  cursor: pointer;
+  width: 140px;
+  height: 100px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Channel:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.Channel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.ChannelCardOverlay {
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 16px; 
+  pointer-events: none; 
+}
+.SportsNewsBox{
+  position: relative; top: 200px ; left: 30px;
+  width: 760px; height: 640px;
+  background: #4040FF;
+  border-radius: 10px;
+}
+.NewsCard{
+  position: relative; top: 10px; left: 10px;
+  width: 700px; height: 300px;
+  display: flex; justify-content: left;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.NewsCardOverlay{
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 10px; 
+  pointer-events: none; 
+}
+.News {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.NewsTab{
+  width: 700px; height: 70px;
+  display: flex; justify-content: left;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+}
+.NewsTab:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.NewsCard123 {
+  border-radius: 8px;
+  cursor: pointer;
+  width: 80px;
+  height: 60px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.NewsCard123:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.News123 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.News123:hover{
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 8px; 
+  pointer-events: none; 
+}
+
+.NewsCard123Overlay {
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  color: white;
+  font-size: 0.4em;
+  font-weight: 600;
+  border-radius: 8px; 
+  pointer-events: none; 
+}
+.LatestSports{
+  position: relative; top: 25px; left: 20px;
+}
+.ViewAll{
+  position: absolute; top: 18px; left: 660px;
+  padding: 7px;
+}
+.NewsSport{
+  position: absolute; top: 185px; left: 10px;
+}
+.NewsTitle{
+  font-size:small;
+  position: relative; top: 200px; left: 10px;
+}
+.NewsDescription{
+  position: relative; top: 190px; left: 10px;
+}
+.NewsPublished{
+  position: relative; top: 190px; left: 10px;
+}
+.CoachesBox{
+  position: relative; top: -220px ; left: 950px;
+  width: 500px; height: 535px; background: #4040FF;
+  border-radius: 10px;
+  justify-content: center;
+}
+
+.CoachTab{
+  width: 460px; height: 135px;
+  display: flex; flex-direction: column;
+  position: relative; 
+  background:#646cff;
+  border-radius: 10px;
+}
+.CoachTab:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+.CoachName{
+  position: absolute; top: 0px; left: 60px;
+}
+.SuggestedCoaches{
+  position: relative; top: 10px; left: 20px;
+}
+.BrowseAllCoaches{
+  position: relative; top: 30px; left: 20px;
+  width: 460px;
+}
+.SupportMenu{
+  position: relative; top: -190px; left: -20px;
+  align-self: bottom;
+  background: #4040FF;
+  max-width: 1600px; height: 310px;    
+  margin: 0 auto;         
+  padding: 16px;
+  width: 1457.5px;
+
+}
+.SMenuFormat{
+  position: relative; top: 20px;left: 500px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;
+  text-justify:flex-start; 
+
+}
+
+.SportsFAQ{
+  position: absolute; top: 11.5px; left: 500px;
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.CommunityFAQ{
+  position: absolute; top: 11.5px; left: 700px;
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.CompanyFAQ{
+  position: absolute; top: 11.5px; left: 900px;
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.LegalFAQ{
+  position: absolute; top: 11.5px; left: 1100px;
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.DevelopedWithFAQ{
+  position: absolute; top: 11.5px; left: 1265px;
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.SMenuSports{
+  position: absolute; top: 63px;left: 500px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;  
+  text-justify:flex-start; 
+}
+
+.SMenuCommunity{
+  position: absolute; top: 63px;left: 700px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;  
+  text-justify:flex-start; 
+}
+.SMenuCompany{
+  position: absolute; top: 63px;left: 900px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;  
+  text-justify:flex-start; 
+}
+.SMenuLegal{
+  position: absolute; top: 63px;left: 1100px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;  
+  text-justify:flex-start; 
+}
+.SMenuDevelopedWith{
+  position: absolute; top: 63px;left: 1265px;
+  display:flex;
+  flex-direction:column;   
+  column-gap: 1px;
+  text-align:flex-start;  
+  text-justify:flex-start; 
+}
+.SMenuSportsy{
+  position: absolute; top: 70px; left: 60px ;
+  width: 290px;
+}
+.SMenuLogotxtAlign{
+  position: absolute; top: -40px; left: 50px ;
+  width: 200px;
+}
+.small{
+  font-size: small;
+}
+
+.line{
+  position: absolute; top: 320px; left: -20px;
+  background-color: rgb(71, 74, 74);
+  height: 2px;
+  width: 1488.5px;
+}
+
+.page{
+  max-width: auto;
+  width: 100%;
+  margin: 0 auto;   
+}
+.copyrightDIV{
+  position: absolute; top: 342px; left: -20px;
+  background: #4040FF;
+  max-width: 1600px; height: 70px;    
+  margin: 0 auto;         
+  width: 1509.5px;
+}
+.copyrightdivtxt{
+  position: absolute; top: 0px; left: 60px;
+}
